@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" fill="none">
+  <rect width="240" height="240" rx="120" fill="#FFE4E6"/>
+  <circle cx="120" cy="92" r="36" fill="#9F1239" fill-opacity="0.22"/>
+  <path d="M52 196C52 158.445 82.445 128 120 128C157.555 128 188 158.445 188 196V208H52V196Z" fill="#9F1239" fill-opacity="0.22"/>
+  <text x="120" y="226" text-anchor="middle" fill="#881337" font-size="20" font-family="Arial, sans-serif">Groom</text>
+</svg>

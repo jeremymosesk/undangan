@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" fill="none">
+  <rect width="240" height="240" rx="120" fill="#FCE7F3"/>
+  <circle cx="120" cy="92" r="36" fill="#BE185D" fill-opacity="0.2"/>
+  <path d="M52 196C52 158.445 82.445 128 120 128C157.555 128 188 158.445 188 196V208H52V196Z" fill="#BE185D" fill-opacity="0.2"/>
+  <text x="120" y="226" text-anchor="middle" fill="#9D174D" font-size="20" font-family="Arial, sans-serif">Bride</text>
+</svg>
